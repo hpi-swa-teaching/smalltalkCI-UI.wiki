@@ -28,6 +28,6 @@ zip writeToFileNamed: sarName , '.sar'.
 
 Modify `packages` and `sarName` as needed, and run the script. Just `Accept` every single popup and wait for the script to finish.
 
-Copy the Scamper directory of your Resources Folder into the root direcotry of the sar archive (which in fact is just a zip archive, so you can use any zip utility).
+Copy the project directory of your Resources Folder into the root direcotry of the sar archive (which in fact is just a zip archive, so you can use any zip utility).
 
 Congratulations! You will now find the .sar file in the `Resources` folder of your Squeak image.
