@@ -5,7 +5,7 @@ Insert this script into your Squeak workspace:
 
 
 sarName := 'Scamper-Release-X.X'.
-packages := 'HTML Scamper WebClient'.
+packages := 'SWT16-Project11-Tests SWT16-Project11-Core BaselineOfSWT16Project11'.
 folder := 'Scamper'.
 preamble := String new.
 zip := ZipArchive new.
