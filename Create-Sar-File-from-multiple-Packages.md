@@ -5,7 +5,7 @@ Insert this script into your Squeak workspace:
 
 
 sarName := 'SGI-Release-X.X'.
-packages := 'SWT16-Project11-Tests SWT16-Project11-Core BaselineOfSWT16Project11'.
+packages := 'SWT16-Project11-Tests SWT16-Project11-Core BaselineOfSWT16Project11 SmalltalkCI-Core STON-Core'.
 folder := 'Smalltalk-CI-GUI'.
 preamble := String new.
 zip := ZipArchive new.
