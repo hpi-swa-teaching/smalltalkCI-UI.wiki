@@ -6,5 +6,5 @@
    - lines of code
       - git ls-files | xargs cat | wc -l
    - commits
-      - git rev-list --count oldRelease ^newRelease
+      - git rev-list --count newCommitId ^oldCommitId
 
