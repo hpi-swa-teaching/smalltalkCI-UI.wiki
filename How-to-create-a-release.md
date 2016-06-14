@@ -4,7 +4,7 @@
 4. make screenshot of current ui for later presentation
 5. create statistics
    - lines of code
-   git ls-files | xargs cat | wc -l
+      - git ls-files | xargs cat | wc -l
    - commits
-   git rev-list --count oldRelease ^newRelease
+      - git rev-list --count oldRelease ^newRelease
 
