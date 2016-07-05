@@ -1,6 +1,6 @@
 Für Release-spezifische Änderungen siehe: [Releases](https://github.com/HPI-SWA-Teaching/SWT16-Project-11/releases)
 
-# Sprint 4 (2) | 21.6.2016 - 28.6.2016 | release v0.4.0 (to be published)
+# Sprint 4 (2) | 21.6.2016 - 28.6.2016 | release v0.4.0
 <a href="https://drive.google.com/uc?export=view&id=0B6axTTL7DfkKYXJKemtiX2Q4bkU"><img src="https://drive.google.com/uc?export=view&id=0B6axTTL7DfkKYXJKemtiX2Q4bkU" style="width: 50%; height: 50%; max-height: 200px" title="Click for the larger version." /></a>
 
 **Commits in diesem Release: 16**
