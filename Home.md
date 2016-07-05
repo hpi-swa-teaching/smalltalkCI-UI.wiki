@@ -1,1 +1,1 @@
-Welcome to the SWT16-Project-11 wiki!
+Welcome to the smalltalkCI-UI wiki!
